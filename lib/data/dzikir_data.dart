@@ -1,0 +1,212 @@
+import 'models/islamic_content_models.dart';
+
+/// Susunan Wirid Ba'da Sholat Fardhu Mazhab Syafi'i & Dzikir Harian dengan transliterasi Indonesia standar.
+const List<DzikirItem> kDzikirItems = [
+  DzikirItem(
+    id: 'dzikir_istighfar',
+    title: 'Istighfar Ba\'da Sholat',
+    subtitle: 'Dibaca 3× segera setelah salam',
+    targetCount: 3,
+    isBadaSholat: true,
+    recitation: RecitationItem(
+      id: 'rec_dzikir_istighfar',
+      title: 'Istighfar Ba\'da Sholat',
+      subtitle: '3× • Wirid Mazhab Syafi\'i',
+      category: 'dzikir',
+      segments: [
+        RecitationSegment(
+          index: 1,
+          startMs: 0,
+          endMs: 6500,
+          arabic: 'اَسْتَغْفِرُ اللّٰهَ الْعَظِيْمَ الَّذِيْ لَآ اِلٰهَ اِلَّا هُوَ الْحَيُّ الْقَيُّوْمُ وَاَتُوْبُ اِلَيْهِ',
+          latin: 'Astaghfirullāhal-\'azhīm, alladzī lā ilāha illā huwal-hayyul-qayyūmu wa atūbu ilaih.',
+          meaning: 'Aku memohon ampun kepada Allah Yang Maha Agung, yang tiada tuhan selain Dia Yang Mahahidup lagi terus-menerus mengurus makhluk-Nya, dan aku bertobat kepada-Nya.',
+        ),
+      ],
+    ),
+  ),
+  DzikirItem(
+    id: 'dzikir_antas_salam',
+    title: 'Allahumma Antas Salam',
+    subtitle: 'Dibaca 1× setelah Istighfar • HR. Muslim',
+    targetCount: 1,
+    isBadaSholat: true,
+    recitation: RecitationItem(
+      id: 'rec_dzikir_antas_salam',
+      title: 'Allahumma Antas Salam',
+      subtitle: '1× • HR. Muslim',
+      category: 'dzikir',
+      segments: [
+        RecitationSegment(
+          index: 1,
+          startMs: 0,
+          endMs: 7000,
+          arabic: 'اَللّٰهُمَّ اَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْاِكْرَامِ',
+          latin: 'Allāhumma antas-salāmu wa minkas-salāmu tabārakta yā dzal-jalāli wal-ikrām.',
+          meaning: 'Ya Allah, Engkau adalah Maha Pemberi keselamatan dan dari-Mu datang keselamatan. Maha Berkah Engkau wahai Pemilik keagungan dan kemuliaan.',
+        ),
+      ],
+    ),
+  ),
+  DzikirItem(
+    id: 'dzikir_tasbih',
+    title: 'Tasbih (Subhanallah)',
+    subtitle: 'Dibaca 33× • Getar ganda saat mencapai 33',
+    targetCount: 33,
+    isBadaSholat: true,
+    recitation: RecitationItem(
+      id: 'rec_dzikir_tasbih',
+      title: 'Tasbih',
+      subtitle: '33× • HR. Muslim',
+      category: 'dzikir',
+      segments: [
+        RecitationSegment(
+          index: 1,
+          startMs: 0,
+          endMs: 2600,
+          arabic: 'سُبْحَانَ اللّٰهِ',
+          latin: 'Subhānallāh.',
+          meaning: 'Maha Suci Allah.',
+        ),
+      ],
+    ),
+  ),
+  DzikirItem(
+    id: 'dzikir_tahmid',
+    title: 'Tahmid (Alhamdulillah)',
+    subtitle: 'Dibaca 33× • Getar ganda saat mencapai 33',
+    targetCount: 33,
+    isBadaSholat: true,
+    recitation: RecitationItem(
+      id: 'rec_dzikir_tahmid',
+      title: 'Tahmid',
+      subtitle: '33× • HR. Muslim',
+      category: 'dzikir',
+      segments: [
+        RecitationSegment(
+          index: 1,
+          startMs: 0,
+          endMs: 2600,
+          arabic: 'اَلْحَمْدُ لِلّٰهِ',
+          latin: 'Al-hamdu lillāh.',
+          meaning: 'Segala puji bagi Allah.',
+        ),
+      ],
+    ),
+  ),
+  DzikirItem(
+    id: 'dzikir_takbir',
+    title: 'Takbir (Allahu Akbar)',
+    subtitle: 'Dibaca 33× • Getar ganda saat mencapai 33',
+    targetCount: 33,
+    isBadaSholat: true,
+    recitation: RecitationItem(
+      id: 'rec_dzikir_takbir',
+      title: 'Takbir',
+      subtitle: '33× • HR. Muslim',
+      category: 'dzikir',
+      segments: [
+        RecitationSegment(
+          index: 1,
+          startMs: 0,
+          endMs: 2600,
+          arabic: 'اَللّٰهُ اَكْبَرُ',
+          latin: 'Allāhu Akbar.',
+          meaning: 'Allah Maha Besar.',
+        ),
+      ],
+    ),
+  ),
+  DzikirItem(
+    id: 'dzikir_tahlil_100',
+    title: 'Tahlil Penggenap 100',
+    subtitle: 'Dibaca 1× menyempurnakan 99 menjadi 100 • HR. Muslim',
+    targetCount: 1,
+    isBadaSholat: true,
+    recitation: RecitationItem(
+      id: 'rec_dzikir_tahlil_100',
+      title: 'Tahlil Penggenap 100',
+      subtitle: '1× • HR. Muslim',
+      category: 'dzikir',
+      segments: [
+        RecitationSegment(
+          index: 1,
+          startMs: 0,
+          endMs: 8500,
+          arabic: 'لَآ اِلٰهَ اِلَّا اللّٰهُ وَحْدَهٗ لَا شَرِيْكَ لَهٗ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ',
+          latin: 'Lā ilāha illallāhu wahdahū lā syarīka lah, lahul-mulku wa lahul-hamdu wa huwa \'alā kulli syai\'in qadīr.',
+          meaning: 'Tiada tuhan selain Allah Yang Maha Esa, tiada sekutu bagi-Nya. Milik-Nya segala kerajaan dan bagi-Nya segala pujian, dan Dia Mahakuasa atas segala sesuatu.',
+        ),
+      ],
+    ),
+  ),
+  DzikirItem(
+    id: 'dzikir_subhanallah_wabihamdih',
+    title: 'Subhanallahi wa Bihamdih',
+    subtitle: 'Dzikir Pagi & Petang • Target 100×',
+    targetCount: 100,
+    isBadaSholat: false,
+    recitation: RecitationItem(
+      id: 'rec_dzikir_subhanallah_wabihamdih',
+      title: 'Subhanallahi wa Bihamdihi',
+      subtitle: '100× • HR. Bukhari & Muslim',
+      category: 'dzikir',
+      segments: [
+        RecitationSegment(
+          index: 1,
+          startMs: 0,
+          endMs: 4200,
+          arabic: 'سُبْحَانَ اللّٰهِ وَبِحَمْدِهٖ، سُبْحَانَ اللّٰهِ الْعَظِيْمِ',
+          latin: 'Subhānallāhi wa bihamdih, subhānallāhil-\'azhīm.',
+          meaning: 'Maha Suci Allah dan segala puji bagi-Nya, Maha Suci Allah Yang Maha Agung.',
+        ),
+      ],
+    ),
+  ),
+  DzikirItem(
+    id: 'dzikir_hauqalah',
+    title: 'Hauqalah (La Haula wa La Quwwata)',
+    subtitle: 'Perbendaharaan Surga • Target 33×',
+    targetCount: 33,
+    isBadaSholat: false,
+    recitation: RecitationItem(
+      id: 'rec_dzikir_hauqalah',
+      title: 'Hauqalah',
+      subtitle: '33× • HR. Bukhari & Muslim',
+      category: 'dzikir',
+      segments: [
+        RecitationSegment(
+          index: 1,
+          startMs: 0,
+          endMs: 4200,
+          arabic: 'لَا حَوْلَ وَلَا قُوَّةَ اِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيْمِ',
+          latin: 'Lā haula wa lā quwwata illā billāhil-\'aliyyil-\'azhīm.',
+          meaning: 'Tiada daya dan tiada kekuatan melainkan dengan pertolongan Allah Yang Mahatinggi lagi Maha Agung.',
+        ),
+      ],
+    ),
+  ),
+  DzikirItem(
+    id: 'dzikir_shalawat',
+    title: 'Shalawat Nabi',
+    subtitle: 'Dzikir Harian & Hari Jumat • Target 33×',
+    targetCount: 33,
+    isBadaSholat: false,
+    recitation: RecitationItem(
+      id: 'rec_dzikir_shalawat',
+      title: 'Shalawat Nabi',
+      subtitle: '33× • Memohon Syafaat',
+      category: 'dzikir',
+      segments: [
+        RecitationSegment(
+          index: 1,
+          startMs: 0,
+          endMs: 4600,
+          arabic: 'اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ',
+          latin: 'Allāhumma shalli \'alā sayyidinā Muhammadiw wa \'alā āli sayyidinā Muhammad.',
+          meaning: 'Ya Allah, limpahkanlah rahmat kepada junjungan kami Nabi Muhammad beserta keluarga beliau.',
+        ),
+      ],
+    ),
+  ),
+];
